@@ -15,6 +15,23 @@ The application accepts a text statement, sends it to the IBM Watson NLP Emotion
 - Sadness
 
 It also identifies the dominant emotion based on the highest emotion score.
+## Application Screenshots
+
+### 1. Application Homepage
+<img width="906" height="651" alt="image" src="https://github.com/user-attachments/assets/6f071cce-01d4-4846-b088-52a41303b927" />
+
+
+### 2. Emotion Detection – Joy
+<img width="906" height="651" alt="image" src="https://github.com/user-attachments/assets/a567f4e0-d808-4d2d-a73f-53eeeb7b4b93" />
+
+
+### 4. Error Handling
+<img width="369" height="280" alt="image" src="https://github.com/user-attachments/assets/4dbb6fa7-2f82-4881-97e8-34deedf42aa9" />
+
+
+### 5. Code Quality – Pylint
+<img width="393" height="47" alt="image" src="https://github.com/user-attachments/assets/bc3859f5-36aa-44e0-8a3a-fa71c99bec53" />
+
 
 ## Features
 
